@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Mortgage repayment calculator</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="main">
+    <div class="left">
+      <div class="header">
+        <h1>Mortgage calculator</h1>
+        <p class="clear">Clear all</p>
+      </div>
+
+      <div class="amountt">
+        <h3>Mortgage amount</h3>
+        <div class="amount">
+          <p class="sign">$</p>
+          <input class="signi" type="number">
+        </div>
+      </div>
+
+      <div class="term-rate">
+        <div class="term">
+          <h3>Mortgage term</h3>
+          <div class="termm">
+            <input class="termi" type="number">
+            <p class="years">years</p>
+          </div>
+        </div>
+
+        <div class="rate">
+          <h3>Interest rate</h3>
+          <div class="ratt">
+            <input class="ratei" type="number">
+            <p class="percent">%</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mortgage-type">
+        <h3>Mortgage type</h3>
+        <div class="repayment">
+          <input type="radio">
+          <label for="">Repayment</label>
+        </div>
+
+        <div class="interest">
+          <input type="radio">
+          <label for="">Interest only</label>
+        </div>
+      </div>
+
+      <button>
+        <img src="assets/images/icon-calculator.svg" alt="">
+        <p>Calculate repayment</p>
+      </button>
+    </div>
+
+    <div class="right">
+      <img src="assets/images/illustration-empty.svg" alt="">
+      <h2>Results shown here</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis ipsa aperiam error, alias quo tempore natus eum nostrum dolores voluptate?</p>
+    </div>
+  </div>
+
+  
+</body>
+</html>
